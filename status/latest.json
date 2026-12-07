@@ -1,9 +1,9 @@
 {
-  "ranAt": "2026-12-06T10:23:13.982+09:00",
+  "ranAt": "2026-12-07T10:37:30.804+09:00",
   "mode": "live",
   "summary": {
-    "OK": 21,
-    "DRIFT": 2,
+    "OK": 22,
+    "DRIFT": 1,
     "BREAK": 0,
     "AUTH": 4,
     "DOWN": 0,
@@ -15,7 +15,7 @@
       "platform": "kr-biz-calendar",
       "access": "pure",
       "class": "OK",
-      "ms": 21,
+      "ms": 22,
       "note": null,
       "shapeDiff": null
     },
@@ -57,7 +57,7 @@
       "platform": "japan-bridge",
       "access": "read",
       "class": "OK",
-      "ms": 1332,
+      "ms": 1399,
       "note": null,
       "shapeDiff": null
     },
@@ -66,7 +66,7 @@
       "platform": "japan-bridge",
       "access": "pure",
       "class": "OK",
-      "ms": 0,
+      "ms": 1,
       "note": null,
       "shapeDiff": null
     },
@@ -75,7 +75,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 114,
+      "ms": 93,
       "note": null,
       "shapeDiff": null
     },
@@ -84,7 +84,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 372,
+      "ms": 439,
       "note": null,
       "shapeDiff": null
     },
@@ -93,7 +93,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 103,
+      "ms": 83,
       "note": null,
       "shapeDiff": null
     },
@@ -102,7 +102,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 65,
+      "ms": 121,
       "note": null,
       "shapeDiff": null
     },
@@ -111,7 +111,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 3007,
+      "ms": 2653,
       "note": null,
       "shapeDiff": null
     },
@@ -120,7 +120,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 1013,
+      "ms": 885,
       "note": null,
       "shapeDiff": null
     },
@@ -129,7 +129,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 184,
+      "ms": 286,
       "note": null,
       "shapeDiff": null
     },
@@ -138,7 +138,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 362,
+      "ms": 365,
       "note": null,
       "shapeDiff": null
     },
@@ -147,7 +147,7 @@
       "platform": "cafe24",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 3348,
+      "ms": 2673,
       "note": null,
       "shapeDiff": null
     },
@@ -156,7 +156,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 255,
+      "ms": 220,
       "note": null,
       "shapeDiff": null
     },
@@ -165,7 +165,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "DRIFT",
-      "ms": 224,
+      "ms": 195,
       "note": "removed originProduct.detailAttribute.optionInfo.optionCombinationGroupNames, originProduct.detailAttribute.optionInfo.optionCombinationGroupNames.optionGroupName1, originProduct.detailAttribute.optionInfo.optionCombinations, originProduct.detailAttribute.optionInfo.optionCombinations[], originProduct.detailAttribute.optionInfo.optionCombinations[].id",
       "shapeDiff": {
         "removed": [
@@ -192,7 +192,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 105,
+      "ms": 95,
       "note": null,
       "shapeDiff": null
     },
@@ -201,7 +201,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 76,
+      "ms": 92,
       "note": null,
       "shapeDiff": null
     },
@@ -210,7 +210,7 @@
       "platform": "naver-commerce",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2547,
+      "ms": 2901,
       "note": null,
       "shapeDiff": null
     },
@@ -237,7 +237,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 388,
+      "ms": 377,
       "note": null,
       "shapeDiff": null
     },
@@ -245,9 +245,9 @@
       "id": "toss-payments.listTransactions",
       "platform": "toss-payments",
       "access": "read",
-      "class": "DRIFT",
-      "ms": 20004,
-      "note": "known issue: Toss test merchants: GET /v1/transactions never answers (observed 2026-10-21/22). Re-check after a live key is available. · Toss API GET /v1/transactions did not answer within 20000ms",
+      "class": "OK",
+      "ms": 10785,
+      "note": null,
       "shapeDiff": null
     },
     {
@@ -255,7 +255,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 81,
+      "ms": 95,
       "note": null,
       "shapeDiff": null
     },
@@ -264,7 +264,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 44,
+      "ms": 55,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -273,7 +273,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 34,
+      "ms": 40,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -290,7 +290,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 1251,
+      "ms": 1260,
       "note": null,
       "shapeDiff": null
     },
@@ -299,7 +299,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 75,
+      "ms": 62,
       "note": null,
       "shapeDiff": null
     }
@@ -323,7 +323,7 @@
       "source": "https://developers.coupangcorp.com/hc/ko/sections/360001148053",
       "ok": false,
       "new": [],
-      "note": "HTTP 403"
+      "note": "extractor found 0 entries (layout changed?)"
     },
     {
       "platform": "toss-payments",
