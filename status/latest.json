@@ -1,9 +1,9 @@
 {
-  "ranAt": "2026-12-08T15:40:32.066+09:00",
+  "ranAt": "2026-12-09T13:31:28.000+09:00",
   "mode": "live",
   "summary": {
-    "OK": 22,
-    "DRIFT": 1,
+    "OK": 19,
+    "DRIFT": 4,
     "BREAK": 0,
     "AUTH": 4,
     "DOWN": 0,
@@ -15,7 +15,7 @@
       "platform": "kr-biz-calendar",
       "access": "pure",
       "class": "OK",
-      "ms": 21,
+      "ms": 25,
       "note": null,
       "shapeDiff": null
     },
@@ -24,7 +24,7 @@
       "platform": "kr-biz-calendar",
       "access": "pure",
       "class": "OK",
-      "ms": 27,
+      "ms": 37,
       "note": null,
       "shapeDiff": null
     },
@@ -57,7 +57,7 @@
       "platform": "japan-bridge",
       "access": "read",
       "class": "OK",
-      "ms": 1377,
+      "ms": 1166,
       "note": null,
       "shapeDiff": null
     },
@@ -75,7 +75,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 186,
+      "ms": 119,
       "note": null,
       "shapeDiff": null
     },
@@ -84,7 +84,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 513,
+      "ms": 353,
       "note": null,
       "shapeDiff": null
     },
@@ -93,7 +93,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 102,
+      "ms": 92,
       "note": null,
       "shapeDiff": null
     },
@@ -102,7 +102,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 90,
+      "ms": 114,
       "note": null,
       "shapeDiff": null
     },
@@ -110,26 +110,39 @@
       "id": "cafe24.listProducts",
       "platform": "cafe24",
       "access": "read",
-      "class": "OK",
-      "ms": 3422,
-      "note": null,
-      "shapeDiff": null
+      "class": "DRIFT",
+      "ms": 5332,
+      "note": "added products[].is_dropshipping",
+      "shapeDiff": {
+        "removed": [],
+        "added": [
+          "products[].is_dropshipping"
+        ],
+        "typeChanged": []
+      }
     },
     {
       "id": "cafe24.getProduct",
       "platform": "cafe24",
       "access": "read",
-      "class": "OK",
-      "ms": 969,
-      "note": null,
-      "shapeDiff": null
+      "class": "DRIFT",
+      "ms": 885,
+      "note": "added product.is_dropshipping, product.sync_default_shop_description",
+      "shapeDiff": {
+        "removed": [],
+        "added": [
+          "product.is_dropshipping",
+          "product.sync_default_shop_description"
+        ],
+        "typeChanged": []
+      }
     },
     {
       "id": "cafe24.listOrders",
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 196,
+      "ms": 174,
       "note": null,
       "shapeDiff": null
     },
@@ -138,7 +151,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 373,
+      "ms": 532,
       "note": null,
       "shapeDiff": null
     },
@@ -147,7 +160,7 @@
       "platform": "cafe24",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2384,
+      "ms": 2790,
       "note": null,
       "shapeDiff": null
     },
@@ -156,7 +169,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 236,
+      "ms": 295,
       "note": null,
       "shapeDiff": null
     },
@@ -165,7 +178,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "DRIFT",
-      "ms": 237,
+      "ms": 315,
       "note": "removed originProduct.detailAttribute.optionInfo.optionCombinationGroupNames, originProduct.detailAttribute.optionInfo.optionCombinationGroupNames.optionGroupName1, originProduct.detailAttribute.optionInfo.optionCombinations, originProduct.detailAttribute.optionInfo.optionCombinations[], originProduct.detailAttribute.optionInfo.optionCombinations[].id",
       "shapeDiff": {
         "removed": [
@@ -192,7 +205,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 80,
+      "ms": 89,
       "note": null,
       "shapeDiff": null
     },
@@ -201,7 +214,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 119,
+      "ms": 107,
       "note": null,
       "shapeDiff": null
     },
@@ -210,7 +223,7 @@
       "platform": "naver-commerce",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2648,
+      "ms": 2719,
       "note": null,
       "shapeDiff": null
     },
@@ -219,7 +232,7 @@
       "platform": "kakao",
       "access": "read",
       "class": "AUTH",
-      "ms": 73,
+      "ms": 72,
       "note": "Kakao refresh token expired (~2 months). Run:  npx @appmonster/mcp-kakao auth",
       "shapeDiff": null
     },
@@ -237,7 +250,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 251,
+      "ms": 346,
       "note": null,
       "shapeDiff": null
     },
@@ -245,9 +258,9 @@
       "id": "toss-payments.listTransactions",
       "platform": "toss-payments",
       "access": "read",
-      "class": "OK",
-      "ms": 14651,
-      "note": null,
+      "class": "DRIFT",
+      "ms": 20004,
+      "note": "known issue: Toss test merchants: GET /v1/transactions never answers (observed 2026-10-21/22). Re-check after a live key is available. · Toss API GET /v1/transactions did not answer within 20000ms",
       "shapeDiff": null
     },
     {
@@ -255,7 +268,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 76,
+      "ms": 101,
       "note": null,
       "shapeDiff": null
     },
@@ -264,7 +277,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 46,
+      "ms": 50,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -273,7 +286,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 40,
+      "ms": 42,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -290,7 +303,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 972,
+      "ms": 1166,
       "note": null,
       "shapeDiff": null
     },
@@ -299,7 +312,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 94,
+      "ms": 78,
       "note": null,
       "shapeDiff": null
     }
