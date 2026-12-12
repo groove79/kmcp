@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-11T18:59:16.794+09:00",
+  "ranAt": "2026-12-12T19:26:34.824+09:00",
   "mode": "live",
   "summary": {
     "OK": 19,
@@ -15,7 +15,7 @@
       "platform": "kr-biz-calendar",
       "access": "pure",
       "class": "OK",
-      "ms": 19,
+      "ms": 20,
       "note": null,
       "shapeDiff": null
     },
@@ -57,7 +57,7 @@
       "platform": "japan-bridge",
       "access": "read",
       "class": "OK",
-      "ms": 1466,
+      "ms": 1389,
       "note": null,
       "shapeDiff": null
     },
@@ -75,7 +75,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 121,
+      "ms": 90,
       "note": null,
       "shapeDiff": null
     },
@@ -84,7 +84,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 416,
+      "ms": 387,
       "note": null,
       "shapeDiff": null
     },
@@ -93,7 +93,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 85,
+      "ms": 110,
       "note": null,
       "shapeDiff": null
     },
@@ -102,7 +102,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 118,
+      "ms": 340,
       "note": null,
       "shapeDiff": null
     },
@@ -111,7 +111,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "DRIFT",
-      "ms": 3930,
+      "ms": 2344,
       "note": "added products[].is_dropshipping",
       "shapeDiff": {
         "removed": [],
@@ -126,7 +126,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "DRIFT",
-      "ms": 994,
+      "ms": 872,
       "note": "added product.is_dropshipping, product.sync_default_shop_description",
       "shapeDiff": {
         "removed": [],
@@ -142,7 +142,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 181,
+      "ms": 177,
       "note": null,
       "shapeDiff": null
     },
@@ -151,7 +151,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 429,
+      "ms": 395,
       "note": null,
       "shapeDiff": null
     },
@@ -160,7 +160,7 @@
       "platform": "cafe24",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2587,
+      "ms": 2497,
       "note": null,
       "shapeDiff": null
     },
@@ -169,7 +169,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 239,
+      "ms": 206,
       "note": null,
       "shapeDiff": null
     },
@@ -178,7 +178,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "DRIFT",
-      "ms": 264,
+      "ms": 250,
       "note": "removed originProduct.detailAttribute.optionInfo.optionCombinationGroupNames, originProduct.detailAttribute.optionInfo.optionCombinationGroupNames.optionGroupName1, originProduct.detailAttribute.optionInfo.optionCombinations, originProduct.detailAttribute.optionInfo.optionCombinations[], originProduct.detailAttribute.optionInfo.optionCombinations[].id",
       "shapeDiff": {
         "removed": [
@@ -205,7 +205,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 92,
+      "ms": 161,
       "note": null,
       "shapeDiff": null
     },
@@ -214,7 +214,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 59,
+      "ms": 74,
       "note": null,
       "shapeDiff": null
     },
@@ -223,7 +223,7 @@
       "platform": "naver-commerce",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2681,
+      "ms": 2729,
       "note": null,
       "shapeDiff": null
     },
@@ -232,7 +232,7 @@
       "platform": "kakao",
       "access": "read",
       "class": "AUTH",
-      "ms": 73,
+      "ms": 72,
       "note": "Kakao refresh token expired (~2 months). Run:  npx @appmonster/mcp-kakao auth",
       "shapeDiff": null
     },
@@ -241,7 +241,7 @@
       "platform": "kakao",
       "access": "write-sandbox",
       "class": "AUTH",
-      "ms": 73,
+      "ms": 72,
       "note": "Kakao refresh token expired (~2 months). Run:  npx @appmonster/mcp-kakao auth",
       "shapeDiff": null
     },
@@ -250,7 +250,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 305,
+      "ms": 281,
       "note": null,
       "shapeDiff": null
     },
@@ -268,7 +268,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 87,
+      "ms": 86,
       "note": null,
       "shapeDiff": null
     },
@@ -286,7 +286,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 43,
+      "ms": 40,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -303,7 +303,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 1456,
+      "ms": 2434,
       "note": null,
       "shapeDiff": null
     },
@@ -312,7 +312,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 64,
+      "ms": 85,
       "note": null,
       "shapeDiff": null
     }
