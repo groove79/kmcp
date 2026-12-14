@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-13T17:22:36.473+09:00",
+  "ranAt": "2026-12-14T17:54:45.124+09:00",
   "mode": "live",
   "summary": {
     "OK": 20,
@@ -24,7 +24,7 @@
       "platform": "kr-biz-calendar",
       "access": "pure",
       "class": "OK",
-      "ms": 35,
+      "ms": 29,
       "note": null,
       "shapeDiff": null
     },
@@ -57,7 +57,7 @@
       "platform": "japan-bridge",
       "access": "read",
       "class": "OK",
-      "ms": 1220,
+      "ms": 1135,
       "note": null,
       "shapeDiff": null
     },
@@ -66,7 +66,7 @@
       "platform": "japan-bridge",
       "access": "pure",
       "class": "OK",
-      "ms": 0,
+      "ms": 1,
       "note": null,
       "shapeDiff": null
     },
@@ -75,7 +75,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 92,
+      "ms": 125,
       "note": null,
       "shapeDiff": null
     },
@@ -84,7 +84,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 1242,
+      "ms": 1283,
       "note": null,
       "shapeDiff": null
     },
@@ -93,7 +93,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 114,
+      "ms": 96,
       "note": null,
       "shapeDiff": null
     },
@@ -102,7 +102,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 75,
+      "ms": 106,
       "note": null,
       "shapeDiff": null
     },
@@ -111,7 +111,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "DRIFT",
-      "ms": 2981,
+      "ms": 3607,
       "note": "added products[].is_dropshipping",
       "shapeDiff": {
         "removed": [],
@@ -126,7 +126,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "DRIFT",
-      "ms": 883,
+      "ms": 839,
       "note": "added product.is_dropshipping, product.sync_default_shop_description",
       "shapeDiff": {
         "removed": [],
@@ -151,7 +151,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 370,
+      "ms": 379,
       "note": null,
       "shapeDiff": null
     },
@@ -160,7 +160,7 @@
       "platform": "cafe24",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2697,
+      "ms": 2519,
       "note": null,
       "shapeDiff": null
     },
@@ -169,7 +169,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 268,
+      "ms": 468,
       "note": null,
       "shapeDiff": null
     },
@@ -178,7 +178,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "DRIFT",
-      "ms": 247,
+      "ms": 244,
       "note": "removed originProduct.detailAttribute.optionInfo.optionCombinationGroupNames, originProduct.detailAttribute.optionInfo.optionCombinationGroupNames.optionGroupName1, originProduct.detailAttribute.optionInfo.optionCombinations, originProduct.detailAttribute.optionInfo.optionCombinations[], originProduct.detailAttribute.optionInfo.optionCombinations[].id",
       "shapeDiff": {
         "removed": [
@@ -205,7 +205,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 80,
+      "ms": 123,
       "note": null,
       "shapeDiff": null
     },
@@ -214,7 +214,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 48,
+      "ms": 60,
       "note": null,
       "shapeDiff": null
     },
@@ -223,7 +223,7 @@
       "platform": "naver-commerce",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2646,
+      "ms": 2877,
       "note": null,
       "shapeDiff": null
     },
@@ -232,7 +232,7 @@
       "platform": "kakao",
       "access": "read",
       "class": "AUTH",
-      "ms": 72,
+      "ms": 75,
       "note": "Kakao refresh token expired (~2 months). Run:  npx @appmonster/mcp-kakao auth",
       "shapeDiff": null
     },
@@ -241,7 +241,7 @@
       "platform": "kakao",
       "access": "write-sandbox",
       "class": "AUTH",
-      "ms": 73,
+      "ms": 76,
       "note": "Kakao refresh token expired (~2 months). Run:  npx @appmonster/mcp-kakao auth",
       "shapeDiff": null
     },
@@ -250,7 +250,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 213,
+      "ms": 342,
       "note": null,
       "shapeDiff": null
     },
@@ -259,7 +259,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 12149,
+      "ms": 5394,
       "note": null,
       "shapeDiff": null
     },
@@ -268,7 +268,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 92,
+      "ms": 86,
       "note": null,
       "shapeDiff": null
     },
@@ -277,7 +277,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 48,
+      "ms": 96,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -286,7 +286,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 95,
+      "ms": 37,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -303,7 +303,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 1281,
+      "ms": 2319,
       "note": null,
       "shapeDiff": null
     },
@@ -312,7 +312,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 108,
+      "ms": 52,
       "note": null,
       "shapeDiff": null
     }
@@ -336,7 +336,7 @@
       "source": "https://developers.coupangcorp.com/hc/ko/sections/360001148053",
       "ok": false,
       "new": [],
-      "note": "HTTP 403"
+      "note": "extractor found 0 entries (layout changed?)"
     },
     {
       "platform": "toss-payments",
