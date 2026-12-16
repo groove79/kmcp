@@ -1,6 +1,11 @@
 {
-  "checkedAt": "2026-12-15T14:57:33.098Z",
+  "checkedAt": "2026-12-16T09:06:22.298Z",
   "entries": [
+    {
+      "title": "Xcode 27과 iPhone Duo 대응 SDK 버전 문의드립니다",
+      "date": "Wed, 16 Dec 2026 05:07:28 +0000",
+      "url": "https://devtalk.kakao.com/t/xcode-27-iphone-duo-sdk/153594"
+    },
     {
       "title": "[iOS] 카카오톡 화면 잠금이 켜져 있고 앱이 종료된 상태에서 오픈채팅 링크로 실행하면 입장 화면이 열리지 않습니다",
       "date": "Tue, 17 Nov 2026 07:50:05 +0000",
@@ -120,11 +125,6 @@
       "title": "카카오 공유 웹훅 문제",
       "date": "Tue, 30 Dec 2025 09:31:01 +0000",
       "url": "https://devtalk.kakao.com/t/topic/147760"
-    },
-    {
-      "title": "iOS 라이트 모드에서 카카오 로그인 화면 아이디/비밀번호 입력 텍스트 가독성 문제",
-      "date": "Wed, 17 Dec 2025 03:20:11 +0000",
-      "url": "https://devtalk.kakao.com/t/ios/147619"
     }
   ]
 }

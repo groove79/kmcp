@@ -1,9 +1,9 @@
 {
-  "ranAt": "2026-12-15T23:57:38.857+09:00",
+  "ranAt": "2026-12-16T18:06:25.720+09:00",
   "mode": "live",
   "summary": {
-    "OK": 20,
-    "DRIFT": 3,
+    "OK": 19,
+    "DRIFT": 4,
     "BREAK": 0,
     "AUTH": 4,
     "DOWN": 0,
@@ -15,7 +15,7 @@
       "platform": "kr-biz-calendar",
       "access": "pure",
       "class": "OK",
-      "ms": 238,
+      "ms": 19,
       "note": null,
       "shapeDiff": null
     },
@@ -24,7 +24,7 @@
       "platform": "kr-biz-calendar",
       "access": "pure",
       "class": "OK",
-      "ms": 1274,
+      "ms": 19,
       "note": null,
       "shapeDiff": null
     },
@@ -57,7 +57,7 @@
       "platform": "japan-bridge",
       "access": "read",
       "class": "OK",
-      "ms": 2955,
+      "ms": 1455,
       "note": null,
       "shapeDiff": null
     },
@@ -75,7 +75,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 93,
+      "ms": 140,
       "note": null,
       "shapeDiff": null
     },
@@ -84,7 +84,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 509,
+      "ms": 1247,
       "note": null,
       "shapeDiff": null
     },
@@ -93,7 +93,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 107,
+      "ms": 92,
       "note": null,
       "shapeDiff": null
     },
@@ -102,7 +102,7 @@
       "platform": "public-data",
       "access": "read",
       "class": "OK",
-      "ms": 146,
+      "ms": 103,
       "note": null,
       "shapeDiff": null
     },
@@ -111,7 +111,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "DRIFT",
-      "ms": 4091,
+      "ms": 3378,
       "note": "added products[].is_dropshipping",
       "shapeDiff": {
         "removed": [],
@@ -126,7 +126,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "DRIFT",
-      "ms": 843,
+      "ms": 976,
       "note": "added product.is_dropshipping, product.sync_default_shop_description",
       "shapeDiff": {
         "removed": [],
@@ -142,7 +142,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 257,
+      "ms": 197,
       "note": null,
       "shapeDiff": null
     },
@@ -151,7 +151,7 @@
       "platform": "cafe24",
       "access": "read",
       "class": "OK",
-      "ms": 376,
+      "ms": 529,
       "note": null,
       "shapeDiff": null
     },
@@ -160,7 +160,7 @@
       "platform": "cafe24",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2530,
+      "ms": 2812,
       "note": null,
       "shapeDiff": null
     },
@@ -169,7 +169,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 277,
+      "ms": 234,
       "note": null,
       "shapeDiff": null
     },
@@ -178,7 +178,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "DRIFT",
-      "ms": 261,
+      "ms": 377,
       "note": "removed originProduct.detailAttribute.optionInfo.optionCombinationGroupNames, originProduct.detailAttribute.optionInfo.optionCombinationGroupNames.optionGroupName1, originProduct.detailAttribute.optionInfo.optionCombinations, originProduct.detailAttribute.optionInfo.optionCombinations[], originProduct.detailAttribute.optionInfo.optionCombinations[].id",
       "shapeDiff": {
         "removed": [
@@ -205,7 +205,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 109,
+      "ms": 155,
       "note": null,
       "shapeDiff": null
     },
@@ -214,7 +214,7 @@
       "platform": "naver-commerce",
       "access": "read",
       "class": "OK",
-      "ms": 49,
+      "ms": 56,
       "note": null,
       "shapeDiff": null
     },
@@ -223,7 +223,7 @@
       "platform": "naver-commerce",
       "access": "write-sandbox",
       "class": "OK",
-      "ms": 2707,
+      "ms": 2761,
       "note": null,
       "shapeDiff": null
     },
@@ -232,7 +232,7 @@
       "platform": "kakao",
       "access": "read",
       "class": "AUTH",
-      "ms": 71,
+      "ms": 72,
       "note": "Kakao refresh token expired (~2 months). Run:  npx @appmonster/mcp-kakao auth",
       "shapeDiff": null
     },
@@ -250,7 +250,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 240,
+      "ms": 366,
       "note": null,
       "shapeDiff": null
     },
@@ -258,9 +258,9 @@
       "id": "toss-payments.listTransactions",
       "platform": "toss-payments",
       "access": "read",
-      "class": "OK",
-      "ms": 14985,
-      "note": null,
+      "class": "DRIFT",
+      "ms": 20008,
+      "note": "known issue: Toss test merchants: GET /v1/transactions never answers (observed 2026-10-21/22). Re-check after a live key is available. · Toss API GET /v1/transactions did not answer within 20000ms",
       "shapeDiff": null
     },
     {
@@ -268,7 +268,7 @@
       "platform": "toss-payments",
       "access": "read",
       "class": "OK",
-      "ms": 55,
+      "ms": 56,
       "note": null,
       "shapeDiff": null
     },
@@ -277,7 +277,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 47,
+      "ms": 95,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -286,7 +286,7 @@
       "platform": "delivery",
       "access": "read",
       "class": "AUTH",
-      "ms": 81,
+      "ms": 89,
       "note": "Delivery Tracker [UNAUTHENTICATED]: Invalid or expired token. — Check DELIVERY_TRACKER_CLIENT_ID / DELIVERY_TRACKER_CLIENT_SECRET (console.tracker.delivery → project → Credentials). IDs created before 2024-05-13 cannot be used as API keys — create new ones.",
       "shapeDiff": null
     },
@@ -303,7 +303,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 3031,
+      "ms": 2124,
       "note": null,
       "shapeDiff": null
     },
@@ -312,7 +312,7 @@
       "platform": "popbill",
       "access": "read",
       "class": "OK",
-      "ms": 64,
+      "ms": 104,
       "note": null,
       "shapeDiff": null
     }
